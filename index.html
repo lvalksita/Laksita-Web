@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Godeliva L.R. | Portfolio</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Icons -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "secondary-fixed-dim": "#c9c6c2",
+                      "on-primary-container": "#f8fff0",
+                      "primary-fixed": "#ceebc2",
+                      "inverse-surface": "#303030",
+                      "surface-bright": "#fcf9f8",
+                      "on-primary-fixed-variant": "#354d2f",
+                      "surface-tint": "#4c6545",
+                      "secondary": "#5f5e5b",
+                      "surface": "#fcf9f8",
+                      "error-container": "#ffdad6",
+                      "secondary-container": "#e5e2dd",
+                      "primary-container": "#627b5a",
+                      "surface-container-highest": "#e4e2e1",
+                      "on-tertiary-fixed-variant": "#623f18",
+                      "tertiary-fixed-dim": "#f0bd8b",
+                      "error": "#ba1a1a",
+                      "on-background": "#1b1c1c",
+                      "tertiary": "#7b542b",
+                      "on-secondary-fixed-variant": "#474743",
+                      "tertiary-container": "#966c41",
+                      "outline": "#74796f",
+                      "outline-variant": "#c3c8bd",
+                      "on-primary": "#ffffff",
+                      "surface-container-high": "#eae7e7",
+                      "on-secondary-fixed": "#1c1c19",
+                      "primary": "#4a6243",
+                      "on-surface": "#1b1c1c",
+                      "on-primary-fixed": "#0a2007",
+                      "on-secondary-container": "#656461",
+                      "on-secondary": "#ffffff",
+                      "background": "#fcf9f8",
+                      "surface-container-low": "#f6f3f2",
+                      "primary-fixed-dim": "#b3cea7",
+                      "inverse-primary": "#b3cea7",
+                      "surface-container-lowest": "#ffffff",
+                      "on-tertiary-container": "#fffbff",
+                      "on-error": "#ffffff",
+                      "secondary-fixed": "#e5e2dd",
+                      "on-surface-variant": "#434840",
+                      "on-tertiary": "#ffffff",
+                      "surface-dim": "#dcd9d9",
+                      "on-error-container": "#93000a",
+                      "inverse-on-surface": "#f3f0f0",
+                      "surface-variant": "#e4e2e1",
+                      "surface-container": "#f0eded",
+                      "tertiary-fixed": "#ffdcbd",
+                      "on-tertiary-fixed": "#2c1600"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "stack-md": "16px",
+                      "gutter": "24px",
+                      "stack-lg": "32px",
+                      "section-padding-desktop": "120px",
+                      "container-max": "1200px",
+                      "section-padding-mobile": "64px",
+                      "stack-sm": "8px"
+              },
+              "fontFamily": {
+                      "headline-md": ["Playfair Display"],
+                      "label-md": ["Inter"],
+                      "body-md": ["Inter"],
+                      "headline-lg": ["Playfair Display"],
+                      "headline-xl": ["Playfair Display"],
+                      "headline-xl-mobile": ["Playfair Display"],
+                      "body-lg": ["Inter"]
+              },
+              "fontSize": {
+                      "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                      "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                      "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "headline-lg": ["48px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                      "headline-xl": ["60px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "headline-xl-mobile": ["40px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                      "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+      </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md border-b border-outline-variant/10 shadow-sm shadow-primary/5 h-20">
+<div class="flex justify-between items-center w-full px-gutter max-w-container-max mx-auto h-full">
+<span class="text-label-md font-headline-md font-bold text-primary">Godeliva L.R.</span>
+<div class="hidden md:flex items-center gap-stack-lg">
+<a class="text-primary border-b-2 border-primary pb-1 font-label-md" href="#home">Home</a>
+<a class="text-secondary hover:text-primary transition-colors font-label-md" href="#about">About</a>
+<a class="text-secondary hover:text-primary transition-colors font-label-md" href="#education">Education</a>
+<a class="text-secondary hover:text-primary transition-colors font-label-md" href="#experience">Experience</a>
+<a class="text-secondary hover:text-primary transition-colors font-label-md" href="#learning">Learning</a>
+<a class="text-secondary hover:text-primary transition-colors font-label-md" href="#contact">Contact</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-lg font-label-md transition-transform active:scale-95 hover:opacity-90">
+                Connect
+            </button>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="pt-32 pb-section-padding-mobile md:pb-section-padding-desktop px-gutter max-w-container-max mx-auto min-h-screen flex items-center" id="home">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-stack-lg items-center">
+<div class="space-y-stack-md">
+<h1 class="font-headline-xl-mobile md:font-headline-xl text-headline-xl-mobile md:text-headline-xl text-primary">
+                        Godeliva Laksita Ramaniya
+                    </h1>
+<p class="font-body-lg text-body-lg text-secondary max-w-md">
+                        CEO Talent Management | SMA Student | Aspiring Web Developer
+                    </p>
+<div class="flex gap-4 pt-stack-md">
+<a class="bg-primary text-on-primary px-8 py-3 rounded-lg font-label-md text-label-md transition-all hover:shadow-lg hover:shadow-primary/20" href="#learning">
+                            View Progress
+                        </a>
+<a class="border-2 border-primary text-primary px-8 py-3 rounded-lg font-label-md text-label-md transition-all hover:bg-primary/5" href="#contact">
+                            Contact Me
+                        </a>
+</div>
+</div>
+<div class="relative flex justify-center md:justify-end">
+<div class="absolute -bottom-6 -right-6 w-full h-full border-2 border-tertiary/20 rounded-xl hidden md:block"></div>
+<div class="relative w-full aspect-[4/5] max-w-sm overflow-hidden rounded-xl bg-surface-container shadow-xl">
+<img class="w-full h-full object-cover" data-alt="A professional, high-end headshot of a confident young female student leader in a modern setting. The lighting is soft and golden, illuminating her face with warmth against a blurred, minimalist architectural background. She wears a clean, professional blazer, reflecting an approachable yet authoritative executive presence. The overall color palette consists of soft sage greens, warm creams, and gold accents, consistent with a high-end personal brand aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCQb9HN8GeS4NcPtHEpTUP4xTqKniXZ08dqpiEmb3xHVpJDRu-wi2uaDGSFnpkd724yeCApdDfQ8CawWWNgaJs4y0G5fRfCjkRwEntyPSF3gT5YMvWM8XdiMkjQw7awOspNC3i1jpVoRvruzc4woMzJJKQY-oY59ZKkIIya8e4YzmV3nN4H1tgUmuy55c9inI-pDFOefGwL_bbu32q0gF1XepXPMN3frbZLXZCLDSI-p_IE1NS71ddoMT114LSoN53i6ufAbSniFI2"/>
+</div>
+</div>
+</div>
+</section>
+<!-- About Me Section -->
+<section class="bg-surface-container-low py-section-padding-mobile md:py-section-padding-desktop" id="about">
+<div class="px-gutter max-w-container-max mx-auto text-center space-y-stack-md">
+<h2 class="font-headline-lg text-headline-lg text-primary">About Me</h2>
+<div class="max-w-3xl mx-auto space-y-stack-md">
+<p class="font-body-lg text-body-lg text-secondary leading-relaxed">
+                        I am a student leader driven by a passion for organization, talent development, and the transformative power of technology. Currently serving as CEO in my talent management initiatives, I bridge the gap between creative vision and structured execution.
+                    </p>
+<p class="font-body-lg text-body-lg text-secondary leading-relaxed">
+                        My journey is one of continuous growth. Whether I'm navigating the challenges of high school at SMA Stella Duce 1 or diving into the logic of HTML and CSS, I approach every task with a discipline rooted in leadership and a curiosity fueled by the future of web development.
+                    </p>
+</div>
+</div>
+</section>
+<!-- Education Section (Timeline) -->
+<section class="py-section-padding-mobile md:py-section-padding-desktop px-gutter max-w-container-max mx-auto" id="education">
+<h2 class="font-headline-lg text-headline-lg text-primary text-center mb-16">Academic Path</h2>
+<div class="relative">
+<!-- Timeline Line -->
+<div class="absolute left-1/2 -translate-x-1/2 h-full w-0.5 bg-primary/20"></div>
+<div class="space-y-12">
+<!-- Current -->
+<div class="flex flex-col md:flex-row items-center gap-8 md:gap-0">
+<div class="flex-1 md:text-right md:pr-12">
+<h3 class="font-headline-md text-headline-md text-primary">SMA Stella Duce 1</h3>
+<p class="font-label-md text-label-md text-tertiary">2022 - Present</p>
+<p class="font-body-md text-body-md text-secondary mt-2">Active student leader and aspiring technologist.</p>
+</div>
+<div class="z-10 w-4 h-4 bg-tertiary rounded-full shadow-lg shadow-tertiary/40 border-4 border-background"></div>
+<div class="flex-1 md:pl-12"></div>
+</div>
+<!-- SMP -->
+<div class="flex flex-col md:flex-row items-center gap-8 md:gap-0">
+<div class="flex-1 md:order-1 md:pl-12">
+<h3 class="font-headline-md text-headline-md text-primary">SMP Immaculata</h3>
+<p class="font-label-md text-label-md text-tertiary">2019 - 2022</p>
+<p class="font-body-md text-body-md text-secondary mt-2">Foundational years of leadership and academic excellence.</p>
+</div>
+<div class="z-10 w-4 h-4 bg-tertiary rounded-full shadow-lg shadow-tertiary/20 border-4 border-background md:order-2"></div>
+<div class="flex-1 md:order-3 md:pr-12"></div>
+</div>
+<!-- SD -->
+<div class="flex flex-col md:flex-row items-center gap-8 md:gap-0">
+<div class="flex-1 md:text-right md:pr-12">
+<h3 class="font-headline-md text-headline-md text-primary">SD Marsudirini</h3>
+<p class="font-label-md text-label-md text-tertiary">2013 - 2019</p>
+<p class="font-body-md text-body-md text-secondary mt-2">Early development and curiosity for learning.</p>
+</div>
+<div class="z-10 w-4 h-4 bg-tertiary rounded-full shadow-lg shadow-tertiary/20 border-4 border-background"></div>
+<div class="flex-1 md:pl-12"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Experience Section -->
+<section class="bg-primary/5 py-section-padding-mobile md:py-section-padding-desktop" id="experience">
+<div class="px-gutter max-w-container-max mx-auto">
+<div class="bg-surface-container-lowest p-stack-lg rounded-xl shadow-sm border border-outline-variant/10">
+<div class="flex flex-col md:flex-row justify-between items-start mb-stack-lg">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-primary">CEO Talent Management</h2>
+<p class="font-label-md text-label-md text-tertiary uppercase tracking-wider">Professional Leadership Role</p>
+</div>
+<span class="mt-4 md:mt-0 bg-primary-container text-on-primary-container px-4 py-1 rounded-full font-label-md text-label-md">Current Role</span>
+</div>
+<div class="grid md:grid-cols-2 gap-stack-lg">
+<div class="space-y-4">
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-primary">verified</span>
+<p class="font-body-md text-body-md text-secondary">Strategic oversight of talent scouting and development programs for emerging creatives.</p>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-primary">verified</span>
+<p class="font-body-md text-body-md text-secondary">Executing marketing strategies that increased brand visibility by 40% across digital channels.</p>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-primary">verified</span>
+<p class="font-body-md text-body-md text-secondary">Managing cross-functional teams to deliver high-impact cultural events and exhibitions.</p>
+</div>
+</div>
+<div class="space-y-4">
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-primary">verified</span>
+<p class="font-body-md text-body-md text-secondary">Negotiating partnerships with local creative hubs to expand internal opportunities.</p>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-primary">verified</span>
+<p class="font-body-md text-body-md text-secondary">Fostering a culture of excellence and iterative feedback within the management team.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Learning Progress (Carousel) -->
+<section class="py-section-padding-mobile md:py-section-padding-desktop px-gutter max-w-container-max mx-auto overflow-hidden" id="learning">
+<div class="flex justify-between items-end mb-12">
+<h2 class="font-headline-lg text-headline-lg text-primary">Learning Progress</h2>
+<div class="flex gap-2">
+<button class="p-2 border border-outline-variant rounded-lg hover:bg-primary/5 transition-colors" id="prevSlide">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<button class="p-2 bg-primary text-on-primary rounded-lg hover:opacity-90 transition-colors" id="nextSlide">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="flex gap-stack-lg overflow-x-auto hide-scrollbar snap-x snap-mandatory" id="carousel">
+<!-- Slide 1 -->
+<div class="min-w-full md:min-w-[calc(50%-16px)] snap-start bg-surface-container-lowest p-6 rounded-xl border border-outline-variant/10 shadow-sm hover:shadow-lg hover:shadow-primary/5 transition-all">
+<div class="aspect-video bg-surface-container-high rounded-lg mb-6 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A clean, minimalist screenshot of a web development project focusing on HTML basic layout structures. The image shows a sleek code editor on one side with clean semantic HTML5 tags and a live preview on the other displaying a structured wireframe. The aesthetic is modern and academic, using a soft sage and cream color palette consistent with a learning environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQ5rEEWtyrBS2ZL79XkfIHeeWme4dPSHdA7Ndwonnp1lAYO9Unb7VjOGXQdZHb1puted5dEt35O91K660nsozk2MoQA6H7-NNlwbTdkWUZk9ueNOUwHPMqP8e1tbA5HtU4BULrW5fYWW0dfEkz8vJeAd5lgonl9Zwmt44aYUTUgMHXqXhZZ7sI9JXAAahlcVWf-tC8oah6VPt3H91-0j81vZhIiIrDTwldvpDzF_3t_kfE7XGBqm_gyybU1e5nlDw_vwGBBbK19x7B"/>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-2">Basic Layouts</h3>
+<p class="font-body-md text-body-md text-secondary">Understanding semantic HTML5 and the fundamentals of document structure for accessible web content.</p>
+</div>
+<!-- Slide 2 -->
+<div class="min-w-full md:min-w-[calc(50%-16px)] snap-start bg-surface-container-lowest p-6 rounded-xl border border-outline-variant/10 shadow-sm hover:shadow-lg hover:shadow-primary/5 transition-all">
+<div class="aspect-video bg-surface-container-high rounded-lg mb-6 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A sophisticated UI design showcase highlighting CSS styling capabilities. The image features a series of elegant cards with soft shadows, subtle gradients, and custom typography. The focus is on the visual refinement and aesthetic touch that CSS brings to raw HTML. Colors are muted sage greens and warm whites, emphasizing a professional and calm user experience." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSnFqxswivmmQFd_LBRZfYuR0CgDrQFFvT2yx8fZ9_x2HBDKzb5RsoBFsBWJJQOTGC2EVXU2hViYiW1fNkz91L3jC1VHXBtErE5pQU9uMeZnaV7wPlZLo1Gi1uocgLDPJ-bMVkuGSVIBpKVN3VHE2J_HreEPGgUXD5fyZr66EMfOgUa56TMBsq0-vUkJNCJ-2yMPCub2UKzyWuhWLwPuiIFIhY-9i09Em3Nm9tscEQ34Q-BqSWym9QOmRwSaqlbzR0zYb7Q3qTry8l"/>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-2">Styling with CSS</h3>
+<p class="font-body-md text-body-md text-secondary">Exploring the power of the box model, flexbox, and CSS variables to create cohesive visual identities.</p>
+</div>
+<!-- Slide 3 -->
+<div class="min-w-full md:min-w-[calc(50%-16px)] snap-start bg-surface-container-lowest p-6 rounded-xl border border-outline-variant/10 shadow-sm hover:shadow-lg hover:shadow-primary/5 transition-all">
+<div class="aspect-video bg-surface-container-high rounded-lg mb-6 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="An artistic representation of responsive web design. Three screens—a smartphone, a tablet, and a desktop monitor—showcase the same website layout adapting perfectly to each screen size. The UI is clean, featuring a professional student portfolio style with sage green accents and elegant serif headers. The lighting is crisp and modern, reflecting a high-tech yet approachable brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBEr6n5PjLt3xa-G6uoD7QU9PLPjoYL0KCocybw24WpiLB-13ZldqNnoJC-X3rZ2iygTNGhiN4XyXZROAq1DC1uGwFd9OoGV5uT4i6pFp1sWPTxcOuk_kvdMFbzHXw0xXF0fzJO1EZUEWNKYQDJ8sIvDdjJGscxq-g9fOEEKVTnBMqbAMZNxSJbH0uGyv__Ecq6sPRLm_KaLXyN78cFNxIOSNcZ7QitXow487z8_75Ixa9jwDigoowxpyPu8qwwZO2r-CSC6oRZ2g96"/>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-2">Responsive Design</h3>
+<p class="font-body-md text-body-md text-secondary">Implementing media queries and fluid grids to ensure a seamless experience across all device sizes.</p>
+</div>
+</div>
+</section>
+<!-- Skills & Competencies -->
+<section class="bg-surface-container py-section-padding-mobile md:py-section-padding-desktop">
+<div class="px-gutter max-w-container-max mx-auto">
+<h2 class="font-headline-lg text-headline-lg text-primary text-center mb-16">Skills &amp; Competencies</h2>
+<div class="grid md:grid-cols-2 gap-stack-lg">
+<!-- Soft Skills -->
+<div class="space-y-stack-md">
+<h3 class="font-headline-md text-headline-md text-tertiary">Leadership &amp; Management</h3>
+<div class="flex flex-wrap gap-3">
+<span class="bg-primary text-on-primary px-4 py-2 rounded-full font-label-md text-label-md">P
